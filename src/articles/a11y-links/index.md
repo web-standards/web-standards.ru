@@ -215,7 +215,7 @@ WAI-ARIA (WAI Accessible Rich Internet Applications Suite) — рекоменд
 - [Компоненты из проекта «No Style Design System»](https://nostyle.herokuapp.com/components) — дизайн-система из [книги «Form Design Patterns»](https://www.smashingmagazine.com/printed-books/form-design-patterns/) Адама Сильвера. Можно посмотреть, как сделать доступно автозаполнение, поле для пароля с возможностью его показа или выбор даты.
 - [Accessible Components](https://github.com/scottaohara/accessible_components) — репозиторий Скотта О’Хары на GitHub. Есть аккордеон, вкладки, переключатели, тултип, модальное окно, хлебные крошки, формы.
 - [Vuetensils](https://vuetensils.stegosource.com/introduction.html) — библиотека доступных Vue-компонентов.
-- [Chakra](https://chakra-ui.com/docs/getting-started) — библиотека доступных React-компонентов.
+- [Chakra](https://chakra-ui.com/docs/get-started/installation) — библиотека доступных React-компонентов.
 - [Angular Material](https://material.angular.io) — доступные Angular-компоненты от Google.
 
 ### Доступные CSS и JavaScript
