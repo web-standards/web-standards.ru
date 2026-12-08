@@ -16,3 +16,5 @@ jobs:
           node-version-file: package.json
       - run: npm ci
       - run: npm run editorconfig
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
