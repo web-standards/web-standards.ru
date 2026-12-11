@@ -16,6 +16,12 @@ web-standards.ru {
 
     redir /tag/html5doctor/ /articles/tags/html/ permanent
 
+    # Apple Podcasts sends the feed's ETag as weak, W/"…-gzip", and encode
+    # only takes the encoding suffix off strong ones, so Apple never got a
+    # 304. If-None-Match compares weakly anyway, so drop the W/
+    @feed path /podcast/feed/ /podcast/feed/*
+    request_header @feed If-None-Match ^W/ ""
+
     @podcast {
         path /podcast/cover.png /podcast/episodes/* /podcast/feed/ /podcast/feed/*
     }
