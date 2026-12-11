@@ -3,6 +3,17 @@ web-standards.ru {
     tls wst@web-standards.ru
     import common web-standards.ru
 
+    # Long-term access log for podcast analytics, in addition to the
+    # short-lived default log from the common snippet
+    log archive {
+        output file /var/log/caddy/web-standards.ru-archive.log {
+            roll_size 100mb
+            roll_keep 1000
+            roll_keep_for 3650d
+        }
+        format json
+    }
+
     redir /tag/html5doctor/ /articles/tags/html/ permanent
 
     @podcast {
